@@ -1,2 +1,2 @@
 # Scaricadaltubo
-script python per scaricare audio da mo3
+script python per scaricare audio da youtube
